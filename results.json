@@ -1,0 +1,44 @@
+{
+  "rows": 40000,
+  "scan_ms": 4.7319,
+  "covering_index_ms": 0.3014,
+  "speedup_x": 15.7,
+  "scan_plan": [
+    "SCAN events"
+  ],
+  "index_plan": [
+    "SEARCH events USING COVERING INDEX idx_ev_type_month_val (event_type=? AND month_idx=?)"
+  ],
+  "monthly_cumulative_cents": [
+    {
+      "month": 1,
+      "rev": 7471647,
+      "cum_rev": 7471647
+    },
+    {
+      "month": 2,
+      "rev": 7628227,
+      "cum_rev": 15099874
+    },
+    {
+      "month": 3,
+      "rev": 7588783,
+      "cum_rev": 22688657
+    },
+    {
+      "month": 4,
+      "rev": 7215944,
+      "cum_rev": 29904601
+    },
+    {
+      "month": 5,
+      "rev": 7490179,
+      "cum_rev": 37394780
+    },
+    {
+      "month": 6,
+      "rev": 7345536,
+      "cum_rev": 44740316
+    }
+  ]
+}
